@@ -7,6 +7,10 @@ and prints it to stdout.
 
 from pathlib import Path
 
+# The joke personifies the router as vain rather than broken: it did the
+# hard work of reaching 99%, then chose the memorable failure over quietly
+# finishing the last percent. Keeping it to one sentence makes the excuse
+# land as a single, quotable line within the 180-character limit.
 LINE = "I carried your download to 99%, then dropped it — I prefer being remembered to being useful."
 
 
